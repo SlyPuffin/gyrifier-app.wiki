@@ -14,7 +14,8 @@ In the project directory, include the following folder and files within:
 }
 `
 ### css_custom_data.json
-`{
+`
+{
   "version": 1.1,
   "atDirectives": [
     {
