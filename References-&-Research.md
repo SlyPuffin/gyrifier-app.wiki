@@ -1,7 +1,7 @@
 # Flashcards Plus
-[Initial Research (PDF Link)](https://teachpsych.org/Resources/Documents/otrp/resources/appleby13flashcard.pdf)
-[Senzaki 2017 - confirming efficacy (Sage Pub Link)](https://journals.sagepub.com/doi/full/10.1177/1475725717719771)
-[Flashcards Plus Slides](https://slideplayer.com/slide/16560047/)
+* [Initial Research (PDF Link)](https://teachpsych.org/Resources/Documents/otrp/resources/appleby13flashcard.pdf)
+* [Senzaki 2017 - confirming efficacy (Sage Pub Link)](https://journals.sagepub.com/doi/full/10.1177/1475725717719771)
+* [Flashcards Plus Slides](https://slideplayer.com/slide/16560047/)
 ### Steps
 1. Write and then memorize the dictionary/textbook definition
 2. Re-write the definition in your own words
