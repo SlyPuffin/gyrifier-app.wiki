@@ -3,6 +3,7 @@
 * [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [Babel JavaScript](https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel)
+* [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
 ## Tailwind IntelliSense
 In the project directory, include the following folder and files within:
 .vscode
