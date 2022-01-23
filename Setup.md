@@ -5,7 +5,7 @@
   * .env file for PlanetScale (Contact Sly Puffin)
 # Running Locally
 ## Connect to the DB
-1. pscale connect [table name] [table branch] --port 3309
+`pscale connect <table name> <table branch> --port 3309`
 # VSCode
 ## Recommended Extensions
 * [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
