@@ -1,3 +1,8 @@
+# Prerequisites
+* [PlanetScale CLI](https://github.com/planetscale/cli)
+  * PlanetScale DB Access (Contact Sly Puffin)
+  * [PlanetScale Login](https://docs.planetscale.com/tutorials/connect-any-application)
+  * .env file for PlanetScale (Contact Sly Puffin)
 # VSCode
 ## Recommended Extensions
 * [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
