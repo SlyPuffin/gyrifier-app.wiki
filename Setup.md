@@ -9,12 +9,9 @@
 2. Log into PlanetScale via a browser.
 3. Authenticate PlanetScale in the CLI (see "PlanetScale DB Access" above).
 4. Confirm the .env file is set up and in the root directory of gyrifier-app.
-5. Run the following command in the command line of choice (Note: Two commands will be run at the same time. It is recommended that you use the same command line software for both commands).
-
-`pscale connect <table name> <table branch> --port 3309`
-
-6. After successful connection, run the application:
-
+5. Run the following command in the command line of choice (Note: Two commands will be run at the same time. It is recommended that you use the same command line software for both commands).  
+`pscale connect <table name> <table branch> --port 3309`  
+6. After successful connection, run the application:  
 `npm run dev`
 # VSCode
 ## Recommended Extensions
@@ -23,9 +20,9 @@
 * [Babel JavaScript](https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel)
 * [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
 ## Tailwind IntelliSense
-In the project directory, include the following folder and files within:
-.vscode
-.vscode/css_custom_data.json
+In the project directory, include the following folder and files within:  
+.vscode  
+.vscode/css_custom_data.json  
 .vscode/settings.json
 ### settings.json
 `{
