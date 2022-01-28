@@ -9,8 +9,8 @@
 2. Log into PlanetScale via a browser.
 3. Authenticate PlanetScale in the CLI (see "PlanetScale DB Access" above).
 4. Confirm the .env file is set up and in the root directory of gyrifier-app.  
-  4a. If you have multiple organizations using PlanetScale, see an available list and select by running
-$ pscale org switch
+  4a. If you have multiple organizations using PlanetScale, see an available list and select by running:  
+  `pscale org switch`
 5. Run the following command in the command line of choice (Note: Two commands will be run at the same time. It is recommended that you use the same command line software for both commands).  
 `pscale connect <table name> <table branch> --port 3309`  
 6. After successful connection, run the application:  
