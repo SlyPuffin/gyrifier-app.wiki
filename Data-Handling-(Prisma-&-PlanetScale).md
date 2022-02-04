@@ -38,7 +38,7 @@ Because referential integrity is upheld in Prisma and not PlanetScale, not forei
 
 To avoid these full table scans, it is recommended to define these indexes on the foreign key fields.
 
-# Further Notes on Best Practices
+## Further Notes on Best Practices
 
 ### An example of a foreign key relation:
 
