@@ -118,7 +118,8 @@ dxgyrifier/main> SHOW CREATE TABLE DxCard;
 ### Making big schema changes
 
 - Prisma and PlanetScale recommend the “Expand and Contract Pattern”
-    - [Prisma’s Guide](https://www.prisma.io/dataguide/types/relational/expand-and-contract-pattern)
+    - [Prisma’s Guide](https://www.prisma.io/dataguide/types/relational/expand-and-contract-pattern)  
+
 An example:
 1. Assume the database and program uses the “name” column. This will be broken up into “first_name” and “last_name”.
 2. Instead of modifying “name”, add “first_name” and “last_name” as separate, new columns.
