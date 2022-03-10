@@ -15,6 +15,8 @@
 `pscale connect <table name> <table branch> --port 3309`  
 6. After successful connection, run the application:  
 `npm run dev`
+
+
 # VSCode
 ## Recommended Extensions
 * [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
